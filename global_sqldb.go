@@ -2,6 +2,7 @@ package mysql_locks
 
 import (
 	"context"
+	"fmt"
 	"database/sql"
 	mariadb_storage "github.com/storage-lock/go-mariadb-storage"
 	mysql_storage "github.com/storage-lock/go-mysql-storage"
@@ -32,6 +33,9 @@ func NewMariadbLockBySqlDbWithOptions(ctx context.Context, db *sql.DB, options *
 }
 
 func GetMariadbLockFactoryBySqlDb(ctx context.Context, db *sql.DB) (*storage_lock_factory.StorageLockFactory[*sql.DB], error) {
+	if db == nil {
+		return nil, fmt.Errorf("db can not nil")
+	}
 	return sqlDbStorageLockFactoryBeanFactory.GetOrInit(ctx, db, func(ctx context.Context) (*storage_lock_factory.StorageLockFactory[*sql.DB], error) {
 		connectionManager := mariadb_storage.NewMariadbConnectionManagerFromSqlDb(db)
 		options := mysql_storage.NewMySQLStorageOptions().SetConnectionManager(connectionManager)
