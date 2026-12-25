@@ -6,6 +6,8 @@ github.com/go-sql-driver/mysql v1.7.1 h1:lUIinVbN1DY0xBg0eMOzmmtGoHwWBbvnWubQUrt
 github.com/go-sql-driver/mysql v1.7.1/go.mod h1:OXbVy3sEdcQ2Doequ6Z5BW6fXNQTmx+9S1MCJN5yJMI=
 github.com/golang-infrastructure/go-goroutine-id v0.0.0-20230917075314-f1af231c0b06 h1:A28MrYe3pSClGhMVyTQF6wd3h3Tt/U31nddoK60+HZQ=
 github.com/golang-infrastructure/go-goroutine-id v0.0.0-20230917075314-f1af231c0b06/go.mod h1:1L+eneS0HXUlZP0tmESGhlmpJ3hl063JGz6UQaJCmY0=
+github.com/golang-infrastructure/go-if-expression v0.0.3 h1:Ic6L/s250nwtQz8CtTFpkWopCwsWmxQErSRkrBqBVj4=
+github.com/golang-infrastructure/go-if-expression v0.0.3/go.mod h1:U4ZtU29/RtZ/cM0tAdBzFaFxENFShSFj+jCRFRE/cv4=
 github.com/golang-infrastructure/go-iterator v0.0.0-20230524171120-56988a9b127c h1:h4321AFRVv5rTKcColUjE5pa+Y1exG1e6aEXn43L/Eg=
 github.com/golang-infrastructure/go-iterator v0.0.0-20230524171120-56988a9b127c/go.mod h1:Guf14ZZ7f7qiE0YpZbUkICcm7LWc3nrn3/gDObT//WI=
 github.com/golang-infrastructure/go-pointer v0.0.5 h1:wzZ/XnXKzD3DWECTnUpUh+xAlGSWqfn/pQyusPNsqrQ=
@@ -25,12 +27,12 @@ github.com/rogpeppe/go-internal v1.14.1 h1:UQB4HGPB6osV0SQTLymcB4TgvyWu6ZyliaW0t
 github.com/rogpeppe/go-internal v1.14.1/go.mod h1:MaRKkUm5W0goXpeCfT7UZI6fk/L7L7so1lCWt35ZSgc=
 github.com/storage-lock/go-events v0.0.5 h1:V8R4wYQ0q7KWZ2cfIdgctMhNY8Uiwgt0a1N3Jsq8Dds=
 github.com/storage-lock/go-events v0.0.5/go.mod h1:eJtZJlcZEKJgDDzuLw+rCrdy3vImJZGQ6gsb55OOcZ4=
-github.com/storage-lock/go-mariadb-storage v0.0.2 h1:WlhahK33QOA4xxXyZ6Bt629BCpc2neygQr6YynuXlTQ=
-github.com/storage-lock/go-mariadb-storage v0.0.2/go.mod h1:kjLtL+FzHkg0TNAVYtTrTXsN09Axu6uxYKjx0X0lloM=
-github.com/storage-lock/go-mysql-storage v0.0.3 h1:/Iw0Y57SEErzw6kaB/HM2Y8GI3UMuI8JwLzWrs5hrSg=
-github.com/storage-lock/go-mysql-storage v0.0.3/go.mod h1:mK1JKesUtGGz7nltJZJIvP1Rdzt5GBnJBP2iNpPRp9s=
-github.com/storage-lock/go-sql-based-storage v0.0.2 h1:2Wd9QUlg0RE7UcsM8906Q7ugUZdWGUpIdgtoOqp/Fwo=
-github.com/storage-lock/go-sql-based-storage v0.0.2/go.mod h1:agqyZRJnddBQnKsYDRaWt6TIrGo7Obkodlpe0QP2WiU=
+github.com/storage-lock/go-mariadb-storage v0.1.1 h1:U6SOqdmT7YoqC7gMAsFFIIU0QaUwFulb4++Wo3jK1Zc=
+github.com/storage-lock/go-mariadb-storage v0.1.1/go.mod h1:GZNnyodJA7JtrgmyhPcd5bLdLKHFgO44FThFt0Fs79g=
+github.com/storage-lock/go-mysql-storage v0.1.1 h1:FrE3b/0K4dbpBI27SjGIDR43znU6+Ev163n0TentRP8=
+github.com/storage-lock/go-mysql-storage v0.1.1/go.mod h1:NRzIP41ZnW1S/rzbF3MazalmeYQz4RM3LAKEsMc/YCE=
+github.com/storage-lock/go-sql-based-storage v0.1.1 h1:ihulhO6oGdP+qo1WAuQtWMGxUp+USldJAediSaSTZsc=
+github.com/storage-lock/go-sql-based-storage v0.1.1/go.mod h1:lk0ZzTRCxQJjkWetEYXNioa96y3jjpbGcjOkbQpfEP8=
 github.com/storage-lock/go-storage v0.1.1 h1:NRput8kY0CnZ0Q/om1rO1nD6WHs6JsV+zGm8tOo0gHM=
 github.com/storage-lock/go-storage v0.1.1/go.mod h1:dadPDy/3aiXNNgGcbqOCZ48Bafo8tHQl3ybhwKZ4I0o=
 github.com/storage-lock/go-storage-events v0.0.6 h1:UM4bITGRrXdlIoCQFEKJAl/F0PMZk1x+eWw4Kj0xB8s=
@@ -39,6 +41,8 @@ github.com/storage-lock/go-storage-lock v0.3.2 h1:KKg1pugEQytAWcon1SfDBBg4c2Glw4
 github.com/storage-lock/go-storage-lock v0.3.2/go.mod h1:LdZizDx1Jc2zVEkhEDMNbcZ767W3cWvKxwWpqfbh6vo=
 github.com/storage-lock/go-storage-lock-factory v0.0.2 h1:EQha+kPfvbgLbfEinuLILE22DTcaTXsX1+7feok2Uck=
 github.com/storage-lock/go-storage-lock-factory v0.0.2/go.mod h1:vg2/LQ5OxpfLRJrUypj1m6sNwtKhzAgfRf3jDXZgakA=
+github.com/storage-lock/go-storage-test-helper v0.0.3 h1:y8B24zJkQaI7uYOW2MTBIHTZXbRpkEG6rS1XMWAttjs=
+github.com/storage-lock/go-storage-test-helper v0.0.3/go.mod h1:Zn6YIq0r0pmK+naGUhRhb7TqTEFDjoU+25yIugt9iAw=
 github.com/storage-lock/go-utils v0.0.2 h1:pdacTOlD+AHqwWVmDqZLcjKF+7p8TjsmlvZ9bmmkIfE=
 github.com/storage-lock/go-utils v0.0.2/go.mod h1:tx8ATHL7yOC0Nyjpba7hJNk0+QNt2XEnMr8NcGm9Gak=
 github.com/stretchr/testify v1.11.1 h1:7s2iGBzp5EwR7/aIZr8ao5+dra3wiQyKjjFuvgVKu7U=
